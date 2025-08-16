@@ -1,0 +1,18 @@
+<template>
+   <lightning-card  variant="Narrow"  title="Conditional Rendering Elements" icon-name="standard:account">
+    
+    
+   <lightning-input type="checkbox" label="Click me" name="clickMe" onchange={handleChange}></lightning-input>
+
+   <div class="slds-p-around_medium">
+
+    <template if:true={showMe}>I am visible</template>
+
+    <template if:false={showMe}>I am not visible</template>
+
+   </div>
+    
+    
+
+</lightning-card>
+</template>

@@ -1,0 +1,24 @@
+<template>
+       <lightning-card  title="Get Account List" icon-name="utility:user">
+
+           <template if:true={accounts.data}></template>
+            <div class="slds-var-m-around_medium">
+                <template for:each={accounts.data} for:item="acc">
+                    <a href="#" key={acc.Id}>
+
+                        <lightning-layout key={acc.Id} class="slds-var-m-around_medium">
+                            <lightning-layout-item>
+                               <p> Name: {acc.Name}<br/>
+                                   Phone:{acc.Phone}
+                               </p> 
+                            </lightning-layout-item>
+                        </lightning-layout>
+                      </a>
+                </template>
+
+            </div>
+
+
+
+       </lightning-card>
+</template>

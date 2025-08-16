@@ -1,0 +1,6 @@
+<aura:component implements="flexipage:AvailableForAllPageTypes">
+    <lightning:card title="Aura Hello world" iconName="custom:custom14">
+    <c:lwcHelloWorld name="Salesforce" aura:id="childLWC"  onfromchild="{! c.myChildren }"/>
+     <lightning:button label="Neutral" title="Neutral action" onclick="{! c.myAction }"/>
+</lightning:card>
+</aura:component>

@@ -1,0 +1,19 @@
+<template>
+
+    <lightning-card  title="Parent to Child Communication">
+        <div class="slds-m-left_x-small">
+            <lightning-button  label="lwcChild1" title="Child 1" onclick={handleClick} > </lightning-button>
+            <lightning-button  label="lwcChild2" title="Child 2" onclick={handleClick} > </lightning-button>
+
+            <br/>
+            <div class="slds-p-around_medium lgc-bg">
+            <lightning-input type="text" label="Enter percentage" value={percentage} onchange={handleChange}></lightning-input>
+            </div>
+        </div>
+
+        <br/>
+        <c-lwc-child-a name="Child One" percentage={percentage} oninformparent={handleChild}></c-lwc-child-a>
+
+    </lightning-card>
+
+</template>

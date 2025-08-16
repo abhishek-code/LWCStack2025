@@ -1,0 +1,26 @@
+<template>
+    <lightning-card  title="Child Communication">
+        <div class="slds-m-left_x-small">
+            I am child {name} and I have been called by parent , count->{counter} <br/>
+            Timestamp:{myDate}
+        </div>
+        <br/>
+
+        <div class="slds-m-left_x-small" >
+            I am having dynamic {percentage} percentage from the parent... <br/>
+            
+            <div style={myStyle}>
+                <br/>
+            </div>
+
+            <div class="slds-p-around_medium lgc-bg">
+            <lightning-input type="text" label="Enter percentage" value={percentage} onchange={handleChange}></lightning-input>
+             <lightning-button  label="lwcChildA" title="inform my parent" onclick={handleClick} > </lightning-button>
+            </div>
+
+
+
+
+        </div>
+    </lightning-card>
+</template>
